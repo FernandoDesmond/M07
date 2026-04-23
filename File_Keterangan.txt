@@ -1,0 +1,4 @@
+NIM = 251130369
+Nama = Fernando Desmond Tandika
+Kelas = TI-A Sore
+Nomor komputer = 25
